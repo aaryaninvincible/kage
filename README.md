@@ -6,6 +6,10 @@ An interactive five-chapter night walk through a Kyoto mountain temple, rendered
 
 ![Kage preview](assets/kage-preview.webp)
 
+## Where to start
+
+Experience all five chapters before opening the implementation notes. For a remix, start with the project structure and identify the assets associated with each scene.
+
 ## What it does
 
 - Moves a live WebGL camera through a mountain temple as the page scrolls.
